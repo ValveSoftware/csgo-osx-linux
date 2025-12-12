@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a problem so we can investigate.
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Your system information
+        Please provide your system info and any diagnostics as requested.
+
+  - type: input
+    id: system_info
+    attributes:
+      label: Steam System Information
+      description: >
+        Paste a link to a GitHub Gist containing your full Steam system
+        information (Steam → Help → System Information).  
+      placeholder: https://gist.github.com/your-gist-here
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue_description
+    attributes:
+      label: Issue Description
+      description: >
+        Describe what you expected to happen and what actually happened.  
+        For long logs or pastes, please link a GitHub Gist.
+      placeholder: Describe the issue in detail…
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction_steps
+    attributes:
+      label: Steps to Reproduce
+      description: >
+        List the steps that cause this issue to occur.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
