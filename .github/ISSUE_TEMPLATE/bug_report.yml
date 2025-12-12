@@ -24,8 +24,8 @@ body:
     attributes:
       label: Have you checked for system updates?
       options:
-        - Yes
-        - No
+        - "Yes"
+        - "No"
     validations:
       required: true
 
