@@ -1,5 +1,5 @@
 name: Bug Report
-description: Report a problem so we can investigate.
+description: Report a problem so we can investigate
 
 body:
   - type: markdown
@@ -16,6 +16,16 @@ body:
         Paste a link to a GitHub Gist containing your full Steam system
         information (Steam → Help → System Information).  
       placeholder: https://gist.github.com/your-gist-here
+    validations:
+      required: true
+
+  - type: dropdown
+    id: system_updates
+    attributes:
+      label: Have you checked for system updates?
+      options:
+        - Yes
+        - No
     validations:
       required: true
 
